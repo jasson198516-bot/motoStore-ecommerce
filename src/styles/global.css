@@ -1,0 +1,50 @@
+:root {
+    --primary: #e63946;
+    --secundary: #1d3557;
+    --accent: #f4a261;
+    --light: #f1faee;
+    --dark: #1d3557;
+    --success: #2a9d8f
+}
+
+body {
+    background-color: #f8f9fa;
+    font-family: 'segoe UI', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+}
+
+@keyframes slideInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }    
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.animate-slide-up {
+    animation: slideInUp 0.5s ease-out;
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.3s ease-out;
+}
+/* Botón estilo MotorStore*/
+.btn-moto {
+    background: linear-gradient(135deg, #e63946, #c1121f) !important;
+    border: none !important;
+    border-radius: 12px !important;
+    padding: 12px 28px !important;
+    font-weight: 600 !important;
+    transition: all 0.3s ease !important;    
+}
+
+.btn-moto:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 20px rgba(230, 57, 70, 0.3) !important;
+}
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: var(--primary); border-radius: 4px; }
